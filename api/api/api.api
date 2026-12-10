@@ -237,6 +237,7 @@ public abstract class com/muedsa/tvbox/api/plugin/IPlugin {
 	public fun <init> (Lcom/muedsa/tvbox/api/plugin/TvBoxContext;)V
 	public abstract fun getOptions ()Lcom/muedsa/tvbox/api/plugin/PluginOptions;
 	public final fun getTvBoxContext ()Lcom/muedsa/tvbox/api/plugin/TvBoxContext;
+	public fun onDestroy (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun onInit (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun onLaunched (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun provideMainScreenService ()Lcom/muedsa/tvbox/api/service/IMainScreenService;
