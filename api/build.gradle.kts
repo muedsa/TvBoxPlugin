@@ -41,7 +41,7 @@ kotlin {
 
 dependencies {
     // 提供以下依赖的API给TvBox和插件使用
-    val protobufVersion = "4.36.2"
+    val protobufVersion = "4.37.0"
     val jsoupVersion = "1.24.1"
     val ktxJsonVersion = "1.13.0"
     val retrofitVersion = "3.0.0"
